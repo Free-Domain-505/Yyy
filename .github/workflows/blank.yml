@@ -1,4 +1,4 @@
-Name: SSHX Direct Runner VPS
+name: SSHX Direct Runner VPS
 
 on:
   workflow_dispatch: # Yeh Actions tab se manual run karne ke liye hai
